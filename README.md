@@ -4,9 +4,9 @@
 
 <br>
 
-# 🎓 ResultAnalyzer
+# Mark Calculator
 
-### *Universal Indian University Result Analyzer & CGPA Calculator*
+### *Simple GPA, CGPA & Percentage Calculator*
 
 <br>
 
@@ -18,154 +18,73 @@
 
 <br>
 
-[![Offline Ready](https://img.shields.io/badge/⚡_OFFLINE--READY-No_Internet_Needed-9b59b6?style=for-the-badge)](https://github.com/vijaymahes9080/mark-calculator)
-[![Zero Dependencies](https://img.shields.io/badge/🚀_ZERO-Dependencies-FF6B6B?style=for-the-badge)](https://github.com/vijaymahes9080/mark-calculator)
-[![Universities](https://img.shields.io/badge/🏛️_UNIVERSITIES-40%2B_Supported-2196F3?style=for-the-badge)](https://github.com/vijaymahes9080/mark-calculator)
-[![Themes](https://img.shields.io/badge/🎨_THEMES-6_Beautiful-FF9800?style=for-the-badge)](https://github.com/vijaymahes9080/mark-calculator)
-
-<br>
-
-> **A comprehensive, offline-ready web application for Indian university students to calculate GPA, CGPA, percentages, and analyze academic performance across multiple semesters.**
+> **A simple, offline-ready web application for Indian university students to calculate GPA, CGPA, and percentages.**
 
 </div>
 
 ---
 
-## 🏠 Dashboard Preview
+## Dashboard Preview
 
 ![Dashboard Preview](assets/dashboard_screenshot.png)
 
-> *Home Dashboard with live CGPA tracking, student profile management, and instant stat cards — all wrapped in a stunning glassmorphism UI.*
+> *Clean interface with marks entry table and instant results.*
 
 ---
 
-## ✨ Features at a Glance
+## Features
 
-<table>
-  <tr>
-    <td align="center" width="180">
-      <h2>🏛️</h2>
-      <b>40+ Universities</b><br>
-      Anna, Delhi, VIT, BITS & more
-    </td>
-    <td align="center" width="180">
-      <h2>⚡</h2>
-      <b>Real-Time Calc</b><br>
-      GPA & CGPA update as you type
-    </td>
-    <td align="center" width="180">
-      <h2>📈</h2>
-      <b>Canvas Charts</b><br>
-      Grade trends & comparisons
-    </td>
-    <td align="center" width="180">
-      <h2>🎨</h2>
-      <b>6 Themes</b><br>
-      Glass, Dark, Ocean, Cyber & more
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="180">
-      <h2>📱</h2>
-      <b>Fully Responsive</b><br>
-      Desktop, tablet & mobile ready
-    </td>
-    <td align="center" width="180">
-      <h2>💾</h2>
-      <b>100% Offline</b><br>
-      No internet needed, LocalStorage
-    </td>
-    <td align="center" width="180">
-      <h2>🔐</h2>
-      <b>Privacy First</b><br>
-      All data stays in your browser
-    </td>
-    <td align="center" width="180">
-      <h2>📤</h2>
-      <b>5 Export Formats</b><br>
-      CSV, Excel, PDF, PNG, JSON
-    </td>
-  </tr>
-</table>
+| Feature | Description |
+|---------|-------------|
+| **GPA Calculator** | Enter subject marks, get instant semester GPA |
+| **CGPA Calculator** | Add previous semesters to calculate overall CGPA |
+| **Percentage** | Auto-calculated from CGPA (CGPA x 9.5) |
+| **Auto Save** | Data saved to browser storage automatically |
+| **Simple UI** | Clean, easy-to-use interface |
 
 ---
 
-## 📋 Marks Entry — Subject-wise Input
+## Marks Entry
 
 ![Marks Entry](assets/marks_entry_screenshot.png)
 
-> *Enter subject codes, credits, internal marks & ESE scores. Status badges (✅ PASS / ❌ FAIL) update instantly. Filter, search, undo/redo — all built in.*
+> *Enter subject codes, credits, internal marks & external scores. Results update instantly.*
 
 ```
-┌─────────────────────────────────────────────────────────────────┐
-│ Subject Code │ Subject Name      │ Credits │ Int  │ ESE │ GP   │
-├──────────────┼───────────────────┼─────────┼──────┼─────┼──────┤
-│ CS3301       │ Data Structures   │    4    │  32  │  48 │  8   │
-│ CS3302       │ Operating Systems │    4    │  35  │  52 │  9   │
-│ CS3303       │ Database Systems  │    3    │  28  │  42 │  7   │
-│ MA3151       │ Linear Algebra    │    4    │  34  │  46 │  8   │
-└─────────────────────────────────────────────────────────────────┘
-         ↓
-   Semester GPA: 8.25  |  Credits Earned: 15/15  |  Status: PASS
+Subject Code │ Subject Name      │ Credits │ Internal │ External │ Grade │ GP
+─────────────┼───────────────────┼─────────┼──────────┼──────────┼───────┼────
+CS3301       │ Data Structures   │    4    │    32    │    48    │   A   │  8
+CS3302       │ Operating Systems │    4    │    35    │    52    │  A+   │  9
+MA3151       │ Linear Algebra    │    4    │    34    │    46    │   A   │  8
 ```
 
 ---
 
-## 📊 Analytics & Charts
+## Analytics & Charts
 
 ![Analytics & Charts](assets/analytics_charts_screenshot.png)
 
-> *Four interactive Canvas-rendered charts give you deep performance insights: grade spread, semester GPA trend, subject-wise comparison, and credit distribution.*
-
-| Chart | Type | What It Shows |
-|-------|------|----------------|
-| 🥧 **Grade Distribution** | Doughnut | O, A+, A, B+, B, C grade spread |
-| 📈 **GPA Trend** | Line Chart | Semester-wise GPA progression |
-| 📊 **Subject Comparison** | Bar Chart | Internal vs ESE marks per subject |
-| 🎯 **Credit Distribution** | Doughnut | Earned credits vs pending credits |
+> *Visual performance insights with grade distribution and subject comparison.*
 
 ---
 
-## 🎨 6 Beautiful Themes
+## Themes
 
 ![Themes Showcase](assets/themes_showcase.png)
 
-> *Switch between 6 stunning themes instantly from the header dropdown — your preference is saved automatically.*
-
-| Theme | Style | Best For |
-|-------|-------|----------|
-| 🌌 **Glassmorphism** | Frosted glass + blur effects | Premium modern look |
-| 🌙 **Dark Mode** | Pure dark with electric accents | Night-time use |
-| ☀️ **Light Mode** | Clean white, crisp UI | Daytime / printing |
-| 🌊 **Academic Ocean** | Professional deep blue tones | Academic presentations |
-| 🌲 **Forest Slate** | Nature-inspired dark greens | Calm focused study |
-| 💜 **Cyber Royal** | Futuristic purple/violet | Style-forward vibe |
+> *Multiple themes available for your preference.*
 
 ---
 
-## 🔮 Predictors & Tools — Desktop & Mobile
+## Predictors & Tools
 
 ![Predictors & Mobile View](assets/predictors_mobile_screenshot.png)
 
-> *Responsive across all devices. Tools work perfectly on phones for quick on-the-go calculations.*
-
-```
-🎯  CGPA Predictor & Target Planner
-    → Enter completed credits, remaining credits & target CGPA
-    → Instantly get the required GPA you need to achieve
-
-📅  Attendance & Shortage Tracker
-    → Enter total & attended classes + threshold %
-    → See your attendance % & how many classes you need
-
-📈  Grade Improvement Planner
-    → Input current grade point & target grade point
-    → Estimate how your CGPA will improve
-```
+> *Responsive across all devices. Works perfectly on phones.*
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # Clone the repository
@@ -177,225 +96,71 @@ cd mark-calculator
 # Open in browser (no server needed!)
 start index.html          # Windows
 open index.html           # macOS
-xdg-open index.html       # Linux
 ```
 
 > **No build step. No dependencies. No internet required. Just open and use!**
 
 ---
 
-## 🏫 Supported Universities
+## Grading System (Default: Anna University R2021)
 
-<details>
-<summary><b>🏛️ Central Universities (16)</b></summary>
-
-| University | Location |
-|------------|----------|
-| Central University of Tamil Nadu | Tamil Nadu |
-| University of Delhi | Delhi |
-| Jawaharlal Nehru University | Delhi |
-| Banaras Hindu University | Uttar Pradesh |
-| Aligarh Muslim University | Uttar Pradesh |
-| University of Hyderabad | Telangana |
-| Pondicherry University | Puducherry |
-| IGNOU | Delhi |
-| Central University of Kerala | Kerala |
-| Central University of Karnataka | Karnataka |
-| Central University of Rajasthan | Rajasthan |
-| Central University of Punjab | Punjab |
-| Central University of Haryana | Haryana |
-| Central University of Odisha | Odisha |
-| Central University of Jammu | J&K |
-| Visva-Bharati | West Bengal |
-
-</details>
-
-<details>
-<summary><b>🏫 State Universities (21)</b></summary>
-
-| University | State |
-|------------|-------|
-| Anna University | Tamil Nadu |
-| Madras University | Tamil Nadu |
-| Bharathiar University | Tamil Nadu |
-| Bharathidasan University | Tamil Nadu |
-| Alagappa University | Tamil Nadu |
-| Periyar University | Tamil Nadu |
-| Mother Teresa Women's University | Tamil Nadu |
-| Manonmaniam Sundaranar University | Tamil Nadu |
-| Tamil Nadu Open University | Tamil Nadu |
-| Madurai Kamaraj University | Tamil Nadu |
-| Annamalai University | Tamil Nadu |
-| Calcutta University | West Bengal |
-| Mumbai University | Maharashtra |
-| Osmania University | Telangana |
-| Andhra University | Andhra Pradesh |
-| Kerala University | Kerala |
-| Kannur University | Kerala |
-| Lucknow University | Uttar Pradesh |
-| Pune University | Maharashtra |
-| Bangalore University | Karnataka |
-| Mysore University | Karnataka |
-
-</details>
-
-<details>
-<summary><b>🎓 Deemed & Autonomous (6)</b></summary>
-
-| University | Location | Type |
-|------------|----------|------|
-| VIT University | Vellore, TN | Deemed |
-| SRM Institute of Science and Technology | Chennai, TN | Deemed |
-| Sathyabama Institute of Science and Technology | Chennai, TN | Deemed |
-| Amrita Vishwa Vidyapeetham | Coimbatore, TN | Deemed |
-| BITS Pilani | Pilani, Rajasthan | Deemed |
-| SASTRA Deemed University | Thanjavur, TN | Deemed |
-
-</details>
+| Grade | Range | Points |
+|-------|-------|--------|
+| O | 90-100 | 10 |
+| A+ | 80-89 | 9 |
+| A | 70-79 | 8 |
+| B+ | 60-69 | 7 |
+| B | 50-59 | 6 |
+| C | 45-49 | 5 |
+| F | 0-44 | 0 |
 
 ---
 
-## 🏛️ University Grading Rules
-
-| University | Regulation | Internal | External | Min ESE Pass | Total Pass |
-|------------|------------|----------|----------|:------------:|:----------:|
-| **Anna University** | R2025 | 50% | 50% | 40 | 50% |
-| **Anna University** | R2021 | 40% | 60% | 45 | 50% |
-| **Anna University** | R2017 | 20% | 80% | 45 | 50% |
-| **Anna University** | R2013 | 20% | 80% | 45 | 50% |
-| **Delhi University** | CBCS | 25% | 75% | 35 | 40% |
-| **Madras University** | Standard | 25% | 75% | 40 | 50% |
-| **VIT University** | Standard | 40% | 60% | 45 | 50% |
-| **BITS Pilani** | Standard | 40% | 60% | 40 | 45% |
-
----
-
-## ⚖️ University Comparison Tool
-
-```
-┌─────────────────────────────┬──────────────────┬──────────────────┐
-│         Metric              │  Anna Univ R2021 │ Delhi Univ CBCS  │
-├─────────────────────────────┼──────────────────┼──────────────────┤
-│ Internal Weightage          │      40%         │      25%         │
-│ External Weightage          │      60%         │      75%         │
-│ Min External Pass Marks     │       45         │       35         │
-│ Min Total Passing Mark      │      50%         │      40%         │
-│ Grade Count                 │       7          │       9          │
-│ Percentage Formula          │  CGPA × 9.5      │  (Obt/Max)×100  │
-└─────────────────────────────┴──────────────────┴──────────────────┘
-```
-
----
-
-## 📤 Export Options
-
-| Format | Description | Use Case |
-|--------|-------------|----------|
-| 📄 **CSV** | Subject-wise marks data | Spreadsheet import |
-| 📊 **Excel (.xlsx)** | Full semester report | Official record keeping |
-| 🖨️ **PDF / Print** | Complete analytics report | Submission / filing |
-| 🖼️ **PNG** | Individual chart images | Presentations |
-| 💾 **JSON** | Complete data backup | Data portability |
-
----
-
-## ⌨️ Keyboard Shortcuts
-
-| Shortcut | Action |
-|----------|--------|
-| `Ctrl + S` | 💾 Save student profile |
-| `Ctrl + Z` | ↩ Undo last change |
-| `Ctrl + Y` | ↪ Redo last change |
-| `Ctrl + P` | 🖨️ Print report / PDF |
-
----
-
-## 📁 Project Structure
+## Project Structure
 
 ```
 mark-calculator/
 │
-├── 📄 index.html                    # Main application entry (single file)
+├── index.html              # Main application
+├── README.md               # Documentation
+├── LICENSE                 # MIT License
 │
-├── 📂 assets/                       # App screenshots & images
-│   ├── 🖼️ hero_banner.png
-│   ├── 🖼️ dashboard_screenshot.png
-│   ├── 🖼️ marks_entry_screenshot.png
-│   ├── 🖼️ analytics_charts_screenshot.png
-│   ├── 🖼️ themes_showcase.png
-│   └── 🖼️ predictors_mobile_screenshot.png
+├── assets/                 # Screenshots
+│   ├── hero_banner.png
+│   ├── dashboard_screenshot.png
+│   ├── marks_entry_screenshot.png
+│   ├── analytics_charts_screenshot.png
+│   ├── themes_showcase.png
+│   └── predictors_mobile_screenshot.png
 │
-├── 📂 css/
-│   ├── 🎨 style.css                 # Core styling
-│   ├── 🎨 themes.css                # 6 theme definitions
-│   └── 📱 responsive.css            # Mobile responsiveness
-│
-└── 📂 js/
-    ├── 💾 storage.js                # LocalStorage manager
-    ├── ✅ validation.js             # Input validation
-    ├── 📊 grade.js                  # Grading engine & presets
-    ├── 🔢 calculator.js             # GPA/CGPA calculations
-    ├── 📈 charts.js                 # Canvas chart rendering
-    ├── 📤 export.js                 # CSV/Excel/PDF export
-    └── 🚀 app.js                    # Main controller
+└── css/
+    └── style.css           # All styles
 ```
 
 ---
 
-## 🛠️ Built With
+## Tech Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Canvas_API-FF6B6B?style=for-the-badge&logo=html5&logoColor=white" alt="Canvas API">
-  <img src="https://img.shields.io/badge/LocalStorage-4ECDC4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="LocalStorage">
-</p>
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
 
 ---
 
-## 📋 Browser Support
+## Browser Support
 
 | Browser | Status |
 |---------|--------|
-| Chrome | ✅ Fully Supported |
-| Firefox | ✅ Fully Supported |
-| Safari | ✅ Fully Supported |
-| Edge | ✅ Fully Supported |
+| Chrome | Fully Supported |
+| Firefox | Fully Supported |
+| Safari | Fully Supported |
+| Edge | Fully Supported |
 
 ---
 
-## 🤝 Contributing
+## License
 
-Contributions are welcome! Feel free to open issues or submit pull requests.
-
-```bash
-# Fork the repo
-# Create your feature branch
-git checkout -b feature/AmazingFeature
-
-# Commit your changes
-git commit -m 'Add some AmazingFeature'
-
-# Push to the branch
-git push origin feature/AmazingFeature
-
-# Open a Pull Request
-```
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgments
-
-- Built for Indian university students struggling with complex grading systems
-- Supports multiple regulations including Anna University R2013, R2017, R2021, R2025
-- 100% offline - no data leaves your browser
+This project is licensed under the MIT License.
 
 ---
 
@@ -404,5 +169,5 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 </p>
 
 <p align="center">
-  <b>⭐ Star this repo if you find it helpful!</b>
+  <b>Star this repo if you find it helpful!</b>
 </p>
