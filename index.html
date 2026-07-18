@@ -1,119 +1,208 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mark Calculator - GPA, CGPA & Percentage</title>
+    <title>Mark Calculator - GPA, CGPA & Percentage Calculator</title>
+    <!-- Google Fonts for Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <div class="container">
-        <header>
-            <h1>Mark Calculator</h1>
-            <p class="subtitle">Calculate GPA, CGPA & Percentage</p>
-        </header>
-
-        <!-- Student Info -->
-        <section class="card">
-            <h2>Student Info</h2>
-            <div class="form-row">
-                <div class="form-group">
-                    <label>Name</label>
-                    <input type="text" id="student-name" placeholder="Enter your name">
+    <div class="app-container">
+        <!-- Sidebar or Header Panel -->
+        <header class="app-header">
+            <div class="logo-area">
+                <div class="logo-icon">📊</div>
+                <div>
+                    <h1>Mark Calculator</h1>
+                    <p class="subtitle">GPA, CGPA & Percentage Hub</p>
                 </div>
-                <div class="form-group">
-                    <label>Roll Number</label>
-                    <input type="text" id="student-roll" placeholder="Enter roll number">
-                </div>
-                <div class="form-group">
-                    <label>Semester</label>
-                    <select id="student-semester">
-                        <option value="1">Semester 1</option>
-                        <option value="2">Semester 2</option>
-                        <option value="3">Semester 3</option>
-                        <option value="4">Semester 4</option>
-                        <option value="5">Semester 5</option>
-                        <option value="6">Semester 6</option>
-                        <option value="7">Semester 7</option>
-                        <option value="8">Semester 8</option>
+            </div>
+            
+            <!-- Quick Info/Theme Selector -->
+            <div class="header-controls">
+                <div class="theme-select-wrapper">
+                    <label for="theme-selector">Palette:</label>
+                    <select id="theme-selector" class="theme-select">
+                        <option value="dark">Sleek Dark</option>
+                        <option value="light">Soft Light</option>
+                        <option value="cyberpunk">Cyberpunk</option>
+                        <option value="forest">Forest Green</option>
+                        <option value="sunset">Sunset Glow</option>
                     </select>
                 </div>
             </div>
-        </section>
+        </header>
 
-        <!-- Marks Entry -->
-        <section class="card">
-            <div class="card-header">
-                <h2>Marks Entry</h2>
-                <button id="btn-add-row" class="btn btn-primary">+ Add Subject</button>
+        <!-- Main Dashboard Layout -->
+        <main class="dashboard-grid">
+            
+            <!-- Left Column: Input Panel -->
+            <div class="input-panel">
+                
+                <!-- Student Info Card -->
+                <section class="card glass-card info-card">
+                    <div class="card-header">
+                        <h2>Personal Details</h2>
+                        <span class="pulse-indicator"></span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="student-name">Student Name</label>
+                            <input type="text" id="student-name" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="student-roll">Roll Number</label>
+                            <input type="text" id="student-roll" placeholder="Enter roll number">
+                        </div>
+                        <div class="form-group">
+                            <label for="student-semester">Active Semester</label>
+                            <select id="student-semester">
+                                <option value="1">Semester 1</option>
+                                <option value="2">Semester 2</option>
+                                <option value="3">Semester 3</option>
+                                <option value="4">Semester 4</option>
+                                <option value="5">Semester 5</option>
+                                <option value="6">Semester 6</option>
+                                <option value="7">Semester 7</option>
+                                <option value="8">Semester 8</option>
+                            </select>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Marks Entry Card -->
+                <section class="card glass-card marks-card">
+                    <div class="card-header">
+                        <h2>Marks Entry</h2>
+                        <button id="btn-add-row" class="btn btn-primary">+ Add Subject</button>
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table id="marks-table">
+                            <thead>
+                                <tr>
+                                    <th>Subject Code</th>
+                                    <th>Subject Name</th>
+                                    <th>Credits</th>
+                                    <th>Internal (Max)</th>
+                                    <th>External (Max)</th>
+                                    <th>Internal Rec</th>
+                                    <th>External Rec</th>
+                                    <th>Total</th>
+                                    <th>Grade</th>
+                                    <th>GP</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="marks-body">
+                                <!-- Rows loaded dynamically by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Previous Semesters Card -->
+                <section class="card glass-card prev-sem-card">
+                    <div class="card-header">
+                        <h2>Previous Semesters (Cumulative CGPA)</h2>
+                        <button id="btn-add-sem" class="btn btn-secondary">+ Add Semester</button>
+                    </div>
+                    <div id="prev-semesters" class="prev-semesters-list">
+                        <!-- Dynamic semester entries -->
+                    </div>
+                    <p class="hint">Fill in past GPA and credits to merge them with current semester marks.</p>
+                </section>
             </div>
 
-            <div class="table-wrapper">
-                <table id="marks-table">
-                    <thead>
-                        <tr>
-                            <th>Subject Code</th>
-                            <th>Subject Name</th>
-                            <th>Credits</th>
-                            <th>Internal (out of)</th>
-                            <th>External (out of)</th>
-                            <th>Total</th>
-                            <th>Grade</th>
-                            <th>GP</th>
-                            <th>Status</th>
-                            <th>Action</th>
-                        </tr>
-                    </thead>
-                    <tbody id="marks-body">
-                        <!-- Rows added by JS -->
-                    </tbody>
-                </table>
-            </div>
-        </section>
+            <!-- Right Column: Results & Analytics Panel -->
+            <div class="analytics-panel">
+                
+                <!-- Main Results Card -->
+                <section class="card results-card gradient-card">
+                    <h2>Live Metrics</h2>
+                    <div class="results-grid">
+                        <div class="result-box">
+                            <span class="result-label">Semester GPA</span>
+                            <span class="result-value" id="result-gpa">0.00</span>
+                        </div>
+                        <div class="result-box">
+                            <span class="result-label">Overall CGPA</span>
+                            <span class="result-value animate-glow" id="result-cgpa">0.00</span>
+                        </div>
+                        <div class="result-box">
+                            <span class="result-label">Percentage</span>
+                            <span class="result-value" id="result-percentage">0.00%</span>
+                        </div>
+                        <div class="result-box">
+                            <span class="result-label">Credits Earned</span>
+                            <span class="result-value" id="result-credits">0 / 0</span>
+                        </div>
+                    </div>
 
-        <!-- Results -->
-        <section class="card results-card">
-            <h2>Results</h2>
-            <div class="results-grid">
-                <div class="result-box">
-                    <span class="result-label">Semester GPA</span>
-                    <span class="result-value" id="result-gpa">0.00</span>
-                </div>
-                <div class="result-box">
-                    <span class="result-label">CGPA</span>
-                    <span class="result-value" id="result-cgpa">0.00</span>
-                </div>
-                <div class="result-box">
-                    <span class="result-label">Percentage</span>
-                    <span class="result-value" id="result-percentage">0.00%</span>
-                </div>
-                <div class="result-box">
-                    <span class="result-label">Credits Earned</span>
-                    <span class="result-value" id="result-credits">0 / 0</span>
-                </div>
-            </div>
+                    <div class="calc-actions">
+                        <button id="btn-calculate" class="btn btn-success">Update Calculations</button>
+                        <button id="btn-reset" class="btn btn-danger">Reset Workspace</button>
+                    </div>
+                </section>
 
-            <div class="calc-actions">
-                <button id="btn-calculate" class="btn btn-success">Calculate Results</button>
-                <button id="btn-reset" class="btn btn-secondary">Reset All</button>
-            </div>
-        </section>
+                <!-- Dynamic Analytics Visualization -->
+                <section class="card glass-card analytics-visual-card">
+                    <h2>Visual Analytics & Performance</h2>
+                    <div class="analytics-container">
+                        <!-- Custom SVG Grade Distribution Chart -->
+                        <div class="chart-box">
+                            <h3>Grade Distribution</h3>
+                            <div class="chart-wrapper" id="grade-chart-container">
+                                <!-- SVG generated by JS -->
+                            </div>
+                        </div>
+                        <!-- SVG Performance Trend -->
+                        <div class="chart-box">
+                            <h3>Subject-wise Performance</h3>
+                            <div class="chart-wrapper" id="subject-chart-container">
+                                <!-- SVG generated by JS -->
+                            </div>
+                        </div>
+                    </div>
+                </section>
 
-        <!-- Previous Semesters (for CGPA) -->
-        <section class="card">
-            <div class="card-header">
-                <h2>Previous Semesters (for CGPA)</h2>
-                <button id="btn-add-sem" class="btn btn-primary">+ Add Semester</button>
+                <!-- Target CGPA Predictor Card -->
+                <section class="card glass-card predictor-card">
+                    <h2>CGPA Goal Predictor</h2>
+                    <div class="predictor-content">
+                        <p class="hint">Calculate what GPA you need in future semesters to hit your dream CGPA.</p>
+                        <div class="form-group predictor-form">
+                            <div class="predictor-row">
+                                <label for="target-cgpa">Target CGPA Goal:</label>
+                                <div class="slider-container">
+                                    <input type="range" id="target-cgpa" min="5.0" max="10.0" step="0.1" value="8.5">
+                                    <span id="target-cgpa-val" class="badge-value">8.5</span>
+                                </div>
+                            </div>
+                            <div class="predictor-row">
+                                <label for="remaining-credits">Remaining Credits:</label>
+                                <input type="number" id="remaining-credits" min="1" max="150" value="60" class="mini-input">
+                            </div>
+                        </div>
+                        <div class="predictor-result" id="predictor-result-box">
+                            <span class="predictor-label">Required Target GPA:</span>
+                            <span class="predictor-value" id="required-gpa-val">-</span>
+                            <p class="predictor-feedback" id="predictor-feedback-text">Enter current GPA & target to check feasibility.</p>
+                        </div>
+                    </div>
+                </section>
             </div>
-            <div id="prev-semesters">
-                <!-- Previous semester data -->
-            </div>
-            <p class="hint">Enter GPA and credits for completed semesters to calculate your overall CGPA.</p>
-        </section>
+            
+        </main>
 
-        <footer>
-            <p>Mark Calculator - Built for Indian University Students</p>
+        <footer class="app-footer">
+            <p>Mark Calculator &copy; 2026. Made with ❤️ for Students. Offline & Local Storage Secured.</p>
         </footer>
     </div>
 
